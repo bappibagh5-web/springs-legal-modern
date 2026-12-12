@@ -191,6 +191,7 @@ const content = {
     help: "These services explain procedure. They cannot advise you on your own case or represent you.",
   },
   related: [
+    { label: "Colorado Springs divorce laws", to: "/family-law/colorado-springs-divorce-laws" },
     {
       label: "How protection orders affect custody in Colorado",
       to: "/family-law/protection-orders-and-custody",

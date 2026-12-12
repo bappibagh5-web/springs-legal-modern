@@ -268,6 +268,12 @@ export const PRACTICE_AREAS = [
         summary: "How protection orders affect parenting time and decision-making.",
       },
       {
+        slug: "colorado-springs-divorce-laws",
+        path: "/family-law/colorado-springs-divorce-laws",
+        title: "Colorado Springs Divorce Laws",
+        summary: "Residency, grounds, automatic orders, property, annulment and court fees.",
+      },
+      {
         slug: "el-paso-county-family-court-guide",
         path: "/family-law/el-paso-county-family-court-guide",
         title: "El Paso County Court Guide",
@@ -349,6 +355,7 @@ export const PAGE_UPDATED = {
   "/family-law/allocation-of-parental-responsibilities": "2026-11-10",
   "/family-law/protection-orders-and-custody": "2026-11-10",
   "/family-law/el-paso-county-family-court-guide": "2026-10-18",
+  "/family-law/colorado-springs-divorce-laws": "2026-12-12",
   "/protection-orders": "2026-11-10",
   "/protection-orders/permanent-protection-order": UPDATED,
   "/protection-orders/temporary-protection-order": UPDATED,

@@ -238,6 +238,7 @@ const content = {
     help: "The El Paso County Self-Help Center in Room S101 can explain forms but cannot give legal advice.",
   },
   related: [
+    { label: "Colorado Springs divorce laws", to: "/family-law/colorado-springs-divorce-laws" },
     {
       label: "Child custody (allocation of parental responsibilities)",
       to: "/family-law/allocation-of-parental-responsibilities",

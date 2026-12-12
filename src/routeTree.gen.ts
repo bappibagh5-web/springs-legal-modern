@@ -52,6 +52,7 @@ import { Route as FamilyLawIndexRouteImport } from './routes/family-law.index'
 import { Route as FamilyLawAdoptionRouteImport } from './routes/family-law.adoption'
 import { Route as FamilyLawAllocationOfParentalResponsibilitiesRouteImport } from './routes/family-law.allocation-of-parental-responsibilities'
 import { Route as FamilyLawChildSupportRouteImport } from './routes/family-law.child-support'
+import { Route as FamilyLawColoradoSpringsDivorceLawsRouteImport } from './routes/family-law.colorado-springs-divorce-laws'
 import { Route as FamilyLawDivorceSeparationRouteImport } from './routes/family-law.divorce-separation'
 import { Route as FamilyLawElPasoCountyFamilyCourtGuideRouteImport } from './routes/family-law.el-paso-county-family-court-guide'
 import { Route as FamilyLawProtectionOrdersAndCustodyRouteImport } from './routes/family-law.protection-orders-and-custody'
@@ -297,6 +298,12 @@ const FamilyLawChildSupportRoute = FamilyLawChildSupportRouteImport.update({
   path: '/family-law/child-support',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FamilyLawColoradoSpringsDivorceLawsRoute =
+  FamilyLawColoradoSpringsDivorceLawsRouteImport.update({
+    id: '/family-law/colorado-springs-divorce-laws',
+    path: '/family-law/colorado-springs-divorce-laws',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FamilyLawDivorceSeparationRoute =
   FamilyLawDivorceSeparationRouteImport.update({
     id: '/family-law/divorce-separation',
@@ -424,6 +431,7 @@ export interface FileRoutesByFullPath {
   '/family-law/adoption': typeof FamilyLawAdoptionRoute
   '/family-law/allocation-of-parental-responsibilities': typeof FamilyLawAllocationOfParentalResponsibilitiesRoute
   '/family-law/child-support': typeof FamilyLawChildSupportRoute
+  '/family-law/colorado-springs-divorce-laws': typeof FamilyLawColoradoSpringsDivorceLawsRoute
   '/family-law/divorce-separation': typeof FamilyLawDivorceSeparationRoute
   '/family-law/el-paso-county-family-court-guide': typeof FamilyLawElPasoCountyFamilyCourtGuideRoute
   '/family-law/protection-orders-and-custody': typeof FamilyLawProtectionOrdersAndCustodyRoute
@@ -481,6 +489,7 @@ export interface FileRoutesByTo {
   '/family-law/adoption': typeof FamilyLawAdoptionRoute
   '/family-law/allocation-of-parental-responsibilities': typeof FamilyLawAllocationOfParentalResponsibilitiesRoute
   '/family-law/child-support': typeof FamilyLawChildSupportRoute
+  '/family-law/colorado-springs-divorce-laws': typeof FamilyLawColoradoSpringsDivorceLawsRoute
   '/family-law/divorce-separation': typeof FamilyLawDivorceSeparationRoute
   '/family-law/el-paso-county-family-court-guide': typeof FamilyLawElPasoCountyFamilyCourtGuideRoute
   '/family-law/protection-orders-and-custody': typeof FamilyLawProtectionOrdersAndCustodyRoute
@@ -543,6 +552,7 @@ export interface FileRoutesById {
   '/family-law/adoption': typeof FamilyLawAdoptionRoute
   '/family-law/allocation-of-parental-responsibilities': typeof FamilyLawAllocationOfParentalResponsibilitiesRoute
   '/family-law/child-support': typeof FamilyLawChildSupportRoute
+  '/family-law/colorado-springs-divorce-laws': typeof FamilyLawColoradoSpringsDivorceLawsRoute
   '/family-law/divorce-separation': typeof FamilyLawDivorceSeparationRoute
   '/family-law/el-paso-county-family-court-guide': typeof FamilyLawElPasoCountyFamilyCourtGuideRoute
   '/family-law/protection-orders-and-custody': typeof FamilyLawProtectionOrdersAndCustodyRoute
@@ -606,6 +616,7 @@ export interface FileRouteTypes {
     | '/family-law/adoption'
     | '/family-law/allocation-of-parental-responsibilities'
     | '/family-law/child-support'
+    | '/family-law/colorado-springs-divorce-laws'
     | '/family-law/divorce-separation'
     | '/family-law/el-paso-county-family-court-guide'
     | '/family-law/protection-orders-and-custody'
@@ -663,6 +674,7 @@ export interface FileRouteTypes {
     | '/family-law/adoption'
     | '/family-law/allocation-of-parental-responsibilities'
     | '/family-law/child-support'
+    | '/family-law/colorado-springs-divorce-laws'
     | '/family-law/divorce-separation'
     | '/family-law/el-paso-county-family-court-guide'
     | '/family-law/protection-orders-and-custody'
@@ -724,6 +736,7 @@ export interface FileRouteTypes {
     | '/family-law/adoption'
     | '/family-law/allocation-of-parental-responsibilities'
     | '/family-law/child-support'
+    | '/family-law/colorado-springs-divorce-laws'
     | '/family-law/divorce-separation'
     | '/family-law/el-paso-county-family-court-guide'
     | '/family-law/protection-orders-and-custody'
@@ -770,6 +783,7 @@ export interface RootRouteChildren {
   FamilyLawAdoptionRoute: typeof FamilyLawAdoptionRoute
   FamilyLawAllocationOfParentalResponsibilitiesRoute: typeof FamilyLawAllocationOfParentalResponsibilitiesRoute
   FamilyLawChildSupportRoute: typeof FamilyLawChildSupportRoute
+  FamilyLawColoradoSpringsDivorceLawsRoute: typeof FamilyLawColoradoSpringsDivorceLawsRoute
   FamilyLawDivorceSeparationRoute: typeof FamilyLawDivorceSeparationRoute
   FamilyLawElPasoCountyFamilyCourtGuideRoute: typeof FamilyLawElPasoCountyFamilyCourtGuideRoute
   FamilyLawProtectionOrdersAndCustodyRoute: typeof FamilyLawProtectionOrdersAndCustodyRoute
@@ -1088,6 +1102,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FamilyLawChildSupportRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/family-law/colorado-springs-divorce-laws': {
+      id: '/family-law/colorado-springs-divorce-laws'
+      path: '/family-law/colorado-springs-divorce-laws'
+      fullPath: '/family-law/colorado-springs-divorce-laws'
+      preLoaderRoute: typeof FamilyLawColoradoSpringsDivorceLawsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/family-law/divorce-separation': {
       id: '/family-law/divorce-separation'
       path: '/family-law/divorce-separation'
@@ -1316,6 +1337,8 @@ const rootRouteChildren: RootRouteChildren = {
   FamilyLawAllocationOfParentalResponsibilitiesRoute:
     FamilyLawAllocationOfParentalResponsibilitiesRoute,
   FamilyLawChildSupportRoute: FamilyLawChildSupportRoute,
+  FamilyLawColoradoSpringsDivorceLawsRoute:
+    FamilyLawColoradoSpringsDivorceLawsRoute,
   FamilyLawDivorceSeparationRoute: FamilyLawDivorceSeparationRoute,
   FamilyLawElPasoCountyFamilyCourtGuideRoute:
     FamilyLawElPasoCountyFamilyCourtGuideRoute,

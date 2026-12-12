@@ -220,6 +220,7 @@ const content = {
   },
   related: [
     { label: "Divorce lawyer in Colorado Springs", to: "/family-law/divorce-separation" },
+    { label: "Colorado Springs divorce laws", to: "/family-law/colorado-springs-divorce-laws" },
     { label: "Child support lawyer in Colorado Springs", to: "/family-law/child-support" },
     {
       label: "Child custody lawyer in Colorado Springs",

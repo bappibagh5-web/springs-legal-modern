@@ -15,6 +15,7 @@ import {
 const FOOTER_EXTRA_PAGES = [
   practiceService("/family-law/protection-orders-and-custody"),
   practiceService("/family-law/el-paso-county-family-court-guide"),
+  practiceService("/family-law/colorado-springs-divorce-laws"),
 ];
 import { cn } from "@/lib/utils";
 
