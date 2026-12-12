@@ -9,7 +9,11 @@ import { Phone, ChevronDown, ArrowRight } from "lucide-react";
  * /family-law/child-support
  * Money page: "child support lawyer colorado springs" and its variants. URL kept for existing rankings.
  * Every legal statement is tied to a source in `sources`. Verify against the official C.R.S. before publishing.
+ * 2026-12-12: shared care, extraordinary medical and minimum-order text updated to C.R.S. 14-10-115 as amended
+ * by HB25-1159 (Session Laws 2025, ch. 334; (3), (7), (8) effective March 1, 2026). colorado.public.law still
+ * shows the 2024 text for this section, so cite the session law for anything in (3), (7), (8) or (10)(h).
  */
+const HB25_1159 = "https://leg.colorado.gov/laws/session-laws/HB25-1159/334/download";
 
 const PATH = "/family-law/child-support";
 const area = practiceArea("family-law");
@@ -25,7 +29,7 @@ const content = {
   meta: {
     title: "Child Support Lawyer in Colorado Springs | The Kohn Law Firm",
     description:
-      "Colorado Springs child support lawyer Erica Bertini explains how Colorado calculates support, the 92-overnight rule, when support ends at 19, the 10% modification test and how unpaid support is enforced.",
+      "Colorado Springs child support lawyer Erica Bertini explains how Colorado calculates support, the 2026 parenting time credit, when support ends at 19, the 10% modification test and how unpaid support is enforced.",
   },
   eyebrow: "Family Law · El Paso County",
   h1: "Child Support Lawyer in Colorado Springs",
@@ -33,7 +37,7 @@ const content = {
     "The Kohn Law Firm handles child support cases in Colorado Springs and El Paso County: setting support in a divorce or custody case, changing an existing order, and collecting or defending against unpaid support. Erica Bertini leads our family law practice. Colorado sets support with a statewide formula based on both parents' incomes and the number of overnights each parent has.",
   keyFacts: [
     "Colorado child support is based on both parents' combined income, split in proportion to what each parent earns (C.R.S. 14-10-115).",
-    "When each parent has the children more than 92 overnights a year, a shared-care calculation applies and usually lowers the payment.",
+    "Since March 1, 2026, every overnight earns a parenting time credit from a table in the statute. The old 92-overnight threshold no longer applies.",
     "Support normally ends when the youngest child turns 19, or the month after high school graduation if the child is still in school.",
     "A change in circumstances must move support by at least 10% to justify a modification (C.R.S. 14-10-122).",
     "Each unpaid payment becomes a court judgment on its due date, and a passport can be denied once arrears pass $2,500.",
@@ -51,7 +55,7 @@ const content = {
             "Find the basic child support obligation for that combined income and number of children in the schedule in C.R.S. 14-10-115.",
             "Split the basic obligation by income share. If one parent earns $6,000 a month and the other $2,000, they pay 75% and 25%.",
             "Add work-related child care, the children's health insurance premium and extraordinary medical costs, split by the same percentages.",
-            "The parent with fewer overnights usually pays their share to the other parent. With shared care, the formula in the next section applies.",
+            "Subtract each parent's parenting time credit, explained in the next section. The parent who owes more pays the difference to the other parent.",
           ],
         },
         {
@@ -83,27 +87,30 @@ const content = {
       id: "shared-care",
       q: "How does 50/50 or shared parenting time change child support?",
       answer:
-        "When each parent has the children more than 92 overnights a year, Colorado uses a shared physical care calculation. The basic obligation is increased by 50% to reflect two households, each parent's share is weighted by the time the children spend with the other parent, and the parent who owes more pays the difference.",
+        "Since March 1, 2026, each parent gets a parenting time credit for their overnights, read from a table in the statute. The credit is a percentage of the total basic obligation, and it comes off that parent's share. The parent who owes more after credits pays the difference.",
       blocks: [
         {
           law: {
-            cite: "C.R.S. § 14-10-115(3)(h)",
-            text: "...each parent keeps the children overnight for more than ninety-two overnights each year and that both parents contribute to the expenses of the children in addition to the payment of child support.",
+            cite: "C.R.S. § 14-10-115(3)(h), as amended by HB25-1159",
+            text: "...each parent keeps the children for at least one overnight each year and that both parents contribute to the expenses of the children in addition to the payment of child support.",
             plain:
-              "Crossing 92 overnights changes the formula. That is why overnights are often the most contested number in a support case.",
-            url: "https://colorado.public.law/statutes/crs_14-10-115",
+              "Shared care used to start above 92 overnights a year. Now it starts at one overnight, so every overnight counts toward the credit.",
+            url: HB25_1159,
           },
         },
         {
           bullets: [
-            "Multiply the basic obligation by 1.5.",
-            "Split that amount by income share.",
-            "Multiply each parent's share by the percentage of overnights the children spend with the other parent.",
+            "Find each parent's credit percentage in the parenting time table (C.R.S. 14-10-115(8)(h)). For example, 73 overnights is 8.87%, 146 is 32.32% and 182 is 49.75%.",
+            "Multiply the total basic obligation by that percentage to get the parent's credit.",
+            "Subtract the credit from that parent's income share of the basic obligation.",
             "Add each parent's share of child care and extraordinary costs. The parent who owes more pays the difference.",
           ],
         },
         {
-          p: "Even with an equal 50/50 schedule, the higher earner usually still pays some support, because the formula follows income as well as time.",
+          p: "A parent with overnights can never owe more than they would with zero overnights. With two or more children on different schedules, the overnights are averaged across the children (C.R.S. 14-10-115(8)(b)).",
+        },
+        {
+          p: "Even with an equal schedule, the higher earner usually still pays some support. Both credits are about the same, but each parent's share follows income.",
         },
       ],
     },
@@ -111,14 +118,17 @@ const content = {
       id: "added-costs",
       q: "What costs are added to child support in Colorado?",
       answer:
-        "Three costs are added to the basic obligation and divided by income share: work-related child care, the children's share of health insurance premiums, and uninsured medical costs above $250 per child per calendar year.",
+        "Three costs are added to the basic obligation and divided by income share: work-related child care, the children's share of health insurance premiums, and extraordinary medical costs that are ongoing and expected to continue.",
       blocks: [
         {
           bullets: [
             "Child care: net costs from a parent's work, job search or education, after subtracting the federal child care tax credit (C.R.S. 14-10-115(9)).",
             "Health insurance: the premium for the children, with credit to the parent who pays it (C.R.S. 14-10-115(10)).",
-            "Extraordinary medical costs: uninsured costs over $250 per child per year, such as orthodontia or therapy (C.R.S. 14-10-115(10)(h)).",
+            "Extraordinary medical costs: uninsured copays, deductibles and out-of-pocket costs, such as orthodontia, therapy or prescriptions (C.R.S. 14-10-115(10)(h)).",
           ],
+        },
+        {
+          p: "Since March 1, 2026, the old $250 per child yearly threshold is gone. Medical costs go on the worksheet only if they are consistent and expected to continue. One-off costs are reimbursed between the parents instead (C.R.S. 14-10-115(10)(h), as amended by HB25-1159).",
         },
       ],
     },
@@ -229,7 +239,7 @@ const content = {
   faq: [
     {
       q: "What is the minimum child support in Colorado?",
-      a: "If the paying parent's monthly adjusted gross income is $650 or less, the minimum is $10 a month. Between $650 and $1,500, the minimum is $50 for one child, rising to $150 for six or more, unless each parent has more than 92 overnights.",
+      a: "If the paying parent's monthly adjusted gross income is $650 or less, the minimum is $10 a month, whatever the number of children. Above $650, a low-income adjustment applies up to the self-support reserve: the state minimum wage × 29 hours × 50 weeks ÷ 12. In that band, the basic obligation drops to $50 a month for one child, rising to $150 for six or more. Shared parenting time can bring the amount lower (C.R.S. 14-10-115(7)(a)(III), as amended by HB25-1159).",
     },
     {
       q: "Does child support end at 18 in Colorado?",
@@ -246,8 +256,13 @@ const content = {
   ],
   sources: [
     {
-      label: "C.R.S. § 14-10-115 (child support guidelines)",
+      label: "C.R.S. § 14-10-115 (child support guidelines, 2024 text)",
       url: "https://colorado.public.law/statutes/crs_14-10-115",
+    },
+    {
+      label:
+        "HB25-1159, Session Laws 2025, ch. 334 (amends C.R.S. 14-10-115: parenting time table, self-support reserve, low-income adjustment, extraordinary medical; effective March 1, 2026)",
+      url: HB25_1159,
     },
     {
       label: "C.R.S. § 14-10-122 (modification and support judgments)",
