@@ -29,7 +29,7 @@ const content = {
   meta: {
     title: "Child Support Lawyer in Colorado Springs | The Kohn Law Firm",
     description:
-      "Colorado Springs child support lawyer Erica Bertini explains how Colorado calculates support, the 2026 parenting time credit, when support ends at 19, the 10% modification test and how unpaid support is enforced.",
+      "Colorado Springs child support lawyer Erica Bertini explains the 2026 parenting time credit, minimum support, support ending at 19, and changing or enforcing orders.",
   },
   eyebrow: "Family Law · El Paso County",
   h1: "Child Support Lawyer in Colorado Springs",
@@ -129,6 +129,34 @@ const content = {
         },
         {
           p: "Since March 1, 2026, the old $250 per child yearly threshold is gone. Medical costs go on the worksheet only if they are consistent and expected to continue. One-off costs are reimbursed between the parents instead (C.R.S. 14-10-115(10)(h), as amended by HB25-1159).",
+        },
+      ],
+    },
+    {
+      id: "low-income",
+      q: "What is the minimum child support in Colorado in 2026?",
+      answer:
+        "$10 a month if the paying parent's monthly adjusted gross income is $650 or less. Between $650 and $1,831.83 a month, the 2026 self-support reserve, the basic obligation is a flat $50 for one child, rising to $150 for six or more.",
+      blocks: [
+        {
+          law: {
+            cite: "C.R.S. § 14-10-115(3)(g.5), as amended by HB25-1159",
+            text: '"Self-support reserve" means an amount equal to the state hourly minimum wage multiplied by twenty-nine hours per week, multiplied by fifty weeks per year, divided by twelve months.',
+            plain:
+              "Colorado's 2026 minimum wage is $15.16 an hour, so the reserve is $1,831.83 a month. The minimum wage rises to $15.71 in 2027, which moves the reserve to $1,898.29.",
+            url: HB25_1159,
+          },
+        },
+        {
+          bullets: [
+            "Income of $650 or less: $10 a month, whatever the number of children.",
+            "Income above $650 up to $1,831.83: $50 a month for one child, $70 for two, $90 for three, $110 for four, $130 for five and $150 for six or more.",
+            "In that band, support plus child care, insurance and medical add-ons is capped at 10% of the paying parent's income. Before March 1, 2026, the cap was 20%.",
+            "Income above $1,831.83 up to full-time minimum wage ($2,627.73 a month in 2026): the final amount, add-ons included, is capped at 20% of income.",
+          ],
+        },
+        {
+          p: "Shared parenting time can lower these amounts. If the regular calculation with the parenting time credit comes out lower, that lower amount applies (C.R.S. 14-10-115(7)(a)(III) and (IV)).",
         },
       ],
     },
@@ -238,8 +266,8 @@ const content = {
   ],
   faq: [
     {
-      q: "What is the minimum child support in Colorado?",
-      a: "If the paying parent's monthly adjusted gross income is $650 or less, the minimum is $10 a month, whatever the number of children. Above $650, a low-income adjustment applies up to the self-support reserve: the state minimum wage × 29 hours × 50 weeks ÷ 12. In that band, the basic obligation drops to $50 a month for one child, rising to $150 for six or more. Shared parenting time can bring the amount lower (C.R.S. 14-10-115(7)(a)(III), as amended by HB25-1159).",
+      q: "Do low-income parents still have to pay child support in Colorado?",
+      a: "Yes, but the amount is small. A parent with $650 or less a month pays $10. Up to $1,831.83 a month in 2026, support is a flat $50 to $150 depending on the number of children, and add-ons are capped at 10% of income.",
     },
     {
       q: "Does child support end at 18 in Colorado?",
@@ -291,6 +319,11 @@ const content = {
     {
       label: "Colorado Child Support Services, calculating payments",
       url: "https://childsupport.colorado.gov/calculating-payments",
+    },
+    {
+      label:
+        "Colorado Department of Labor and Employment, minimum wage ($15.16 in 2026, $15.71 in 2027)",
+      url: "https://cdle.colorado.gov/dlss",
     },
     {
       label: "El Paso County Child Support Services",
