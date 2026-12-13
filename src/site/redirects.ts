@@ -27,7 +27,10 @@ const CANONICAL_ORIGIN = "https://shimonkohn.com";
  */
 export function redirectFor(url: URL): Response | undefined {
   const path = url.pathname.replace(/\/+$/, "").toLowerCase() || "/";
-  const target = REDIRECTS[path];
+  // Trailing-slash variants (e.g. /blog/) get a permanent 301 to the slashless URL.
+  // Without this the router answers with a temporary 307 and Google keeps both URLs.
+  const stripped = url.pathname.replace(/\/+$/, "") || "/";
+  const target = REDIRECTS[path] ?? (stripped !== url.pathname ? stripped : undefined);
   if (!target) return undefined;
   const host = url.hostname.toLowerCase();
   const origin =
